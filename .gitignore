@@ -1,0 +1,9 @@
+*.env
+*.toml
+venv/
+*.pyc
+__pycache__/
+
+# 로컬 AI 모델 파일 (용량이 커서 git에 커밋 불가)
+# python quantize_model.py 를 실행해 로컬에 생성하세요
+app/model/

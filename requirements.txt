@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+wordcloud
+matplotlib
+google_play_scraper
+transformers
+torch
+openai
+sentencepiece
+protobuf
+onnxruntime
+"optimum[onnxruntime]"
