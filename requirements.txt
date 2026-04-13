@@ -10,4 +10,4 @@ openai
 sentencepiece
 protobuf
 onnxruntime
-"optimum[onnxruntime]"
+optimum[onnxruntime]
